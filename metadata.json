@@ -1,0 +1,6 @@
+{
+  "name": "MobileConnect",
+  "description": "Cross-platform intelligent service and operations console managing 15,000+ customer and service records, 24 REST API workflows, and 88 validation scenarios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

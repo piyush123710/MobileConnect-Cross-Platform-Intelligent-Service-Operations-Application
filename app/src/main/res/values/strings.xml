@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">MobileConnect</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_records">Records</string>
+    <string name="nav_apis">APIs</string>
+    <string name="nav_qa">QA Suite</string>
+    <string name="hero_badge">LIVE OPS • ROOM SQLITE</string>
+    <string name="hero_title">MobileConnect Ops</string>
+    <string name="hero_subtitle">Unified service records, Java REST workflows &amp; cross-platform validation.</string>
+    <string name="action_sync_all">Sync All APIs</string>
+    <string name="action_run_suite">Run Full Suite</string>
+    <string name="action_new_record">New Customer</string>
+    <string name="action_new_ticket">New Ticket</string>
+    <string name="search_records_hint">Search name, org, code, or region...</string>
+    <string name="search_apis_hint">Filter endpoints, methods, or workflows...</string>
+    <string name="search_qa_hint">Filter scenarios or platforms...</string>
+    <string name="seeding_title">Initializing Operations Vault</string>
+    <string name="seeding_subtitle">Loading 15,000+ indexed customer records, 24 API workflows &amp; 88 validation scenarios into local SQLite...</string>
+    <string name="cd_operator_avatar">Operations lead avatar</string>
+    <string name="cd_hero_banner">Network operations architecture banner</string>
+    <string name="cd_close_sheet">Close panel</string>
+    <string name="cd_add_action">Create record or ticket</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_run_endpoint">Execute REST endpoint test</string>
+    <string name="cd_run_scenario">Run validation scenario</string>
+</resources>
